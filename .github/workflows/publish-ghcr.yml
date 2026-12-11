@@ -1,0 +1,52 @@
+# Builds this fork's images and publishes them to GitHub Container Registry:
+#   ghcr.io/<owner>/coneshare:latest     (+ :<short-sha>)
+#   ghcr.io/<owner>/coneshare-mcp:latest (+ :<short-sha>)
+# amd64 only — matches the GCE VM and keeps builds fast.
+name: Publish images to GHCR
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: publish-ghcr
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push
+        run: |
+          set -euo pipefail
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          REG="ghcr.io/${OWNER}"
+          SHA="${GITHUB_SHA:0:10}"
+          export APP_VERSION="fork-${SHA}" GIT_SHA="${SHA}" IMAGE_REGISTRY="${REG}"
+          docker buildx bake \
+            --file docker-bake.hcl \
+            --set "coneshare.platform=linux/amd64" \
+            --set "mcp.platform=linux/amd64" \
+            --set "coneshare.tags=${REG}/coneshare:latest" \
+            --set "coneshare.tags=${REG}/coneshare:${SHA}" \
+            --set "mcp.tags=${REG}/coneshare-mcp:latest" \
+            --set "mcp.tags=${REG}/coneshare-mcp:${SHA}" \
+            --set "*.cache-from=type=gha" \
+            --set "*.cache-to=type=gha,mode=max" \
+            --push \
+            publish
