@@ -60,7 +60,7 @@ describe("ApiKeysSettingsPage", () => {
       </MemoryRouter>
     );
 
-    const guideToggleBtn = screen.getByRole("button", { name: /How to connect your AI agent to Coneshare MCP/i });
+    const guideToggleBtn = screen.getByRole("button", { name: /How to connect your AI agent to Served MCP/i });
     expect(screen.queryByText(/Select your AI tool below/i)).not.toBeInTheDocument();
 
     fireEvent.click(guideToggleBtn);

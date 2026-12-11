@@ -38,11 +38,11 @@ msgstr "账号已经完成验证。"
 msgid "Wrong password."
 msgstr "密码错误。"
 
-msgid "Verify your Coneshare account"
-msgstr "验证您的 Coneshare 账号"
+msgid "Verify your Served account"
+msgstr "验证您的 Served 账号"
 
-msgid "Welcome to Coneshare."
-msgstr "欢迎使用 Coneshare。"
+msgid "Welcome to Served."
+msgstr "欢迎使用 Served。"
 
 msgid "Please verify your email to activate your account:"
 msgstr "请验证您的邮箱以激活您的账号："
@@ -80,11 +80,11 @@ msgstr "验证并查看"
 msgid "If the button does not work, you can copy and paste this link into your browser:"
 msgstr "如果按钮无法点击，您可以复制以下链接并粘贴到浏览器中打开："
 
-msgid "Coneshare Activity Notification"
-msgstr "Coneshare 动态通知"
+msgid "Served Activity Notification"
+msgstr "Served 动态通知"
 
-msgid "Coneshare Alert"
-msgstr "Coneshare 动态提醒"
+msgid "Served Alert"
+msgstr "Served 动态提醒"
 
 msgid "Hi %(owner_name)s,"
 msgstr "您好 %(owner_name)s，"
@@ -137,8 +137,8 @@ msgstr "查看访问会话详情："
 msgid "Show Details"
 msgstr "查看详情"
 
-msgid "Sent by Coneshare Automations."
-msgstr "由 Coneshare 自动化工作流发送。"
+msgid "Sent by Served Automations."
+msgstr "由 Served 自动化工作流发送。"
 
 msgid "All rights reserved."
 msgstr "保留所有权利。"
@@ -146,8 +146,8 @@ msgstr "保留所有权利。"
 msgid "Thank you,"
 msgstr "顺祝商祺，"
 
-msgid "The Coneshare Team"
-msgstr "Coneshare 团队"
+msgid "The Served Team"
+msgstr "Served 团队"
 
 msgid "Anonymous"
 msgstr "匿名访客"
@@ -305,8 +305,8 @@ msgstr "%(uploader)s 向文件收集“%(req_name)s”上传的文件恶意软�
 msgid "Malware scanning failed for uploaded file from %(uploader)s."
 msgstr "%(uploader)s 上传的文件恶意软件扫描失败。"
 
-msgid "Coneshare automation event \"%(event_type)s\" was triggered for %(target)s."
-msgstr "已针对%(target)s触发 Coneshare 自动化事件“%(event_type)s”。"
+msgid "Served automation event \"%(event_type)s\" was triggered for %(target)s."
+msgstr "已针对%(target)s触发 Served 自动化事件“%(event_type)s”。"
 
 msgid "%(minutes)dm %(seconds)ds"
 msgstr "%(minutes)d分%(seconds)d秒"

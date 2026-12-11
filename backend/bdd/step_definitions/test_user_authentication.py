@@ -175,8 +175,8 @@ def verification_email_sent_in_chinese(signup_context, mailoutbox, email):
     assert signup_context['response'].status_code == status.HTTP_202_ACCEPTED
     assert len(mailoutbox) >= 1
     msg = [m for m in mailoutbox if email in m.to][0]
-    assert msg.subject == "验证您的 Coneshare 账号"
-    assert "欢迎使用 Coneshare。" in msg.body
+    assert msg.subject == "验证您的 Served 账号"
+    assert "欢迎使用 Served。" in msg.body
     signup_context['email_message'] = msg
 
 

@@ -47,11 +47,11 @@ msgstr "Het account is al geverifieerd."
 msgid "Wrong password."
 msgstr "Onjuist wachtwoord."
 
-msgid "Verify your Coneshare account"
-msgstr "Verifieer uw Coneshare-account"
+msgid "Verify your Served account"
+msgstr "Verifieer uw Served-account"
 
-msgid "Welcome to Coneshare."
-msgstr "Welkom bij Coneshare."
+msgid "Welcome to Served."
+msgstr "Welkom bij Served."
 
 msgid "Please verify your email to activate your account:"
 msgstr "Verifieer uw e-mailadres om uw account te activeren:"
@@ -89,11 +89,11 @@ msgstr "Verifiëren en bekijken"
 msgid "If the button does not work, you can copy and paste this link into your browser:"
 msgstr "Als de knop niet werkt, kunt u deze link kopiëren en in uw browser plakken:"
 
-msgid "Coneshare Activity Notification"
-msgstr "Coneshare-activiteitsmelding"
+msgid "Served Activity Notification"
+msgstr "Served-activiteitsmelding"
 
-msgid "Coneshare Alert"
-msgstr "Coneshare-waarschuwing"
+msgid "Served Alert"
+msgstr "Served-waarschuwing"
 
 msgid "Hi %(owner_name)s,"
 msgstr "Hallo %(owner_name)s,"
@@ -146,8 +146,8 @@ msgstr "Sessiedetails bekijken:"
 msgid "Show Details"
 msgstr "Details tonen"
 
-msgid "Sent by Coneshare Automations."
-msgstr "Verzonden door Coneshare-automatiseringen."
+msgid "Sent by Served Automations."
+msgstr "Verzonden door Served-automatiseringen."
 
 msgid "All rights reserved."
 msgstr "Alle rechten voorbehouden."
@@ -155,8 +155,8 @@ msgstr "Alle rechten voorbehouden."
 msgid "Thank you,"
 msgstr "Met vriendelijke groet,"
 
-msgid "The Coneshare Team"
-msgstr "Het Coneshare-team"
+msgid "The Served Team"
+msgstr "Het Served-team"
 
 msgid "Anonymous"
 msgstr "Anoniem"
@@ -314,8 +314,8 @@ msgstr "De malwarescan is mislukt voor een geüpload bestand voor bestandsaanvra
 msgid "Malware scanning failed for uploaded file from %(uploader)s."
 msgstr "De malwarescan is mislukt voor een geüpload bestand van %(uploader)s."
 
-msgid "Coneshare automation event \"%(event_type)s\" was triggered for %(target)s."
-msgstr "Coneshare-automatiseringsgebeurtenis \"%(event_type)s\" is geactiveerd voor %(target)s."
+msgid "Served automation event \"%(event_type)s\" was triggered for %(target)s."
+msgstr "Served-automatiseringsgebeurtenis \"%(event_type)s\" is geactiveerd voor %(target)s."
 
 msgid "%(minutes)dm %(seconds)ds"
 msgstr "%(minutes)dm %(seconds)ds"

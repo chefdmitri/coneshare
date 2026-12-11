@@ -279,7 +279,7 @@ export function DataroomViewer({ data, slug, viewId, publicMeta }) {
   const [rootItems, setRootItems] = useState([]);
   const [isRootLoading, setIsRootLoading] = useState(false);
   const [isDownloadingAll, setIsDownloadingAll] = useState(false);
-  const [isPoweredByDismissed, setIsPoweredByDismissed] = useState(false);
+  const [isPoweredByDismissed, setIsPoweredByDismissed] = useState(true); // Served: hide upstream attribution pill
   const [qnaContext, setQnaContext] = useState(null);
   const [currentScopeQnaThreadCount, setCurrentScopeQnaThreadCount] = useState(0);
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(() => {

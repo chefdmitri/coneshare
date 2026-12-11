@@ -6,11 +6,11 @@ const BrandingContext = createContext(null);
 
 export function BrandingProvider({ children }) {
   const [branding, setBranding] = useState({
-    brandName: "Coneshare",
+    brandName: "Served",
     brandLogoUrl: "/logo.svg",
     brandWebsiteUrl: "",
-    termsUrl: "https://www.coneshare.com/terms",
-    privacyPolicyUrl: "https://www.coneshare.com/privacy-policy",
+    termsUrl: "https://joinserved.com/terms",
+    privacyPolicyUrl: "https://joinserved.com/privacy",
   });
   const [isLoading, setIsLoading] = useState(true);
 
@@ -22,11 +22,11 @@ export function BrandingProvider({ children }) {
       const privacy = data?.privacy_policy_url;
 
       setBranding({
-        brandName: data?.brand_name || "Coneshare",
+        brandName: data?.brand_name || "Served",
         brandLogoUrl: data?.brand_logo_url || "/logo.svg",
         brandWebsiteUrl: (websiteUrl && isSafeUrl(websiteUrl)) ? websiteUrl : "",
-        termsUrl: (terms && isSafeUrl(terms)) ? terms : "https://www.coneshare.com/terms",
-        privacyPolicyUrl: (privacy && isSafeUrl(privacy)) ? privacy : "https://www.coneshare.com/privacy-policy",
+        termsUrl: (terms && isSafeUrl(terms)) ? terms : "https://joinserved.com/terms",
+        privacyPolicyUrl: (privacy && isSafeUrl(privacy)) ? privacy : "https://joinserved.com/privacy",
       });
     } catch (error) {
       console.error("Failed to fetch public settings/branding:", error);
@@ -63,11 +63,11 @@ export function useBranding() {
   const context = useContext(BrandingContext);
   if (context === null) {
     return {
-      brandName: "Coneshare",
+      brandName: "Served",
       brandLogoUrl: "/logo.svg",
       brandWebsiteUrl: "",
-      termsUrl: "https://www.coneshare.com/terms",
-      privacyPolicyUrl: "https://www.coneshare.com/privacy-policy",
+      termsUrl: "https://joinserved.com/terms",
+      privacyPolicyUrl: "https://joinserved.com/privacy",
       isLoading: false,
       refetchBranding: async () => {},
     };

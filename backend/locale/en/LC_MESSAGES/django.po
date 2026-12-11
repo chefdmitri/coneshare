@@ -65,11 +65,11 @@ msgstr "Verify and View"
 msgid "If the button does not work, you can copy and paste this link into your browser:"
 msgstr "If the button does not work, you can copy and paste this link into your browser:"
 
-msgid "Coneshare Activity Notification"
-msgstr "Coneshare Activity Notification"
+msgid "Served Activity Notification"
+msgstr "Served Activity Notification"
 
-msgid "Coneshare Alert"
-msgstr "Coneshare Alert"
+msgid "Served Alert"
+msgstr "Served Alert"
 
 msgid "Hi %(owner_name)s,"
 msgstr "Hi %(owner_name)s,"
@@ -119,8 +119,8 @@ msgstr "View Session Details:"
 msgid "Show Details"
 msgstr "Show Details"
 
-msgid "Sent by Coneshare Automations."
-msgstr "Sent by Coneshare Automations."
+msgid "Sent by Served Automations."
+msgstr "Sent by Served Automations."
 
 msgid "All rights reserved."
 msgstr "All rights reserved."
@@ -128,8 +128,8 @@ msgstr "All rights reserved."
 msgid "Thank you,"
 msgstr "Thank you,"
 
-msgid "The Coneshare Team"
-msgstr "The Coneshare Team"
+msgid "The Served Team"
+msgstr "The Served Team"
 
 msgid "Anonymous"
 msgstr "Anonymous"

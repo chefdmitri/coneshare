@@ -130,7 +130,7 @@ export function NDAForm({ slug, onSuccess, publicMeta = null, refToken = null })
 
         <div className="text-center pt-1">
           <a
-            href={brandWebsiteUrl || 'https://www.coneshare.com'}
+            href={brandWebsiteUrl || 'https://joinserved.com'}
             className="text-[11px] text-gray-400 dark:text-zinc-500 hover:text-gray-600 dark:hover:text-zinc-300 transition-colors"
           >
             {t('viewer.declineNda', { defaultValue: 'Decline and leave' })}

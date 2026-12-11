@@ -209,7 +209,7 @@ def _make_resilient_generator(
                 truncation_info = " No bytes could be retrieved."
 
             error_msg = (
-                f"[Coneshare Archive Note]\n"
+                f"[Served Archive Note]\n"
                 f"This file ('{display_name}') could not be processed or retrieved.\n"
                 f"Reason: {error_reason}.{truncation_info}\n"
             )

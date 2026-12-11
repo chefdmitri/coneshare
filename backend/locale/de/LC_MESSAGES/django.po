@@ -41,11 +41,11 @@ msgstr "Das Konto ist bereits bestätigt."
 msgid "Wrong password."
 msgstr "Falsches Passwort."
 
-msgid "Verify your Coneshare account"
-msgstr "Bestätigen Sie Ihr Coneshare-Konto"
+msgid "Verify your Served account"
+msgstr "Bestätigen Sie Ihr Served-Konto"
 
-msgid "Welcome to Coneshare."
-msgstr "Willkommen bei Coneshare."
+msgid "Welcome to Served."
+msgstr "Willkommen bei Served."
 
 msgid "Please verify your email to activate your account:"
 msgstr "Bitte bestätigen Sie Ihre E-Mail-Adresse, um Ihr Konto zu aktivieren:"
@@ -83,11 +83,11 @@ msgstr "Bestätigen und anzeigen"
 msgid "If the button does not work, you can copy and paste this link into your browser:"
 msgstr "Wenn die Schaltfläche nicht funktioniert, können Sie diesen Link kopieren und in Ihren Browser einfügen:"
 
-msgid "Coneshare Activity Notification"
-msgstr "Coneshare-Aktivitätsbenachrichtigung"
+msgid "Served Activity Notification"
+msgstr "Served-Aktivitätsbenachrichtigung"
 
-msgid "Coneshare Alert"
-msgstr "Coneshare-Benachrichtigung"
+msgid "Served Alert"
+msgstr "Served-Benachrichtigung"
 
 msgid "Hi %(owner_name)s,"
 msgstr "Hallo %(owner_name)s,"
@@ -140,8 +140,8 @@ msgstr "Sitzungsdetails:"
 msgid "Show Details"
 msgstr "Details anzeigen"
 
-msgid "Sent by Coneshare Automations."
-msgstr "Gesendet von Coneshare Automatisierungen."
+msgid "Sent by Served Automations."
+msgstr "Gesendet von Served Automatisierungen."
 
 msgid "All rights reserved."
 msgstr "Alle Rechte vorbehalten."
@@ -149,8 +149,8 @@ msgstr "Alle Rechte vorbehalten."
 msgid "Thank you,"
 msgstr "Herzliche Grüße,"
 
-msgid "The Coneshare Team"
-msgstr "Das Coneshare-Team"
+msgid "The Served Team"
+msgstr "Das Served-Team"
 
 msgid "Anonymous"
 msgstr "Anonym"
@@ -308,8 +308,8 @@ msgstr "Virenprüfung für die hochgeladene Datei zu Dateianforderung „%(req_n
 msgid "Malware scanning failed for uploaded file from %(uploader)s."
 msgstr "Virenprüfung für die von %(uploader)s hochgeladene Datei fehlgeschlagen."
 
-msgid "Coneshare automation event \"%(event_type)s\" was triggered for %(target)s."
-msgstr "Coneshare-Automatisierungsereignis „%(event_type)s“ für %(target)s wurde ausgelöst."
+msgid "Served automation event \"%(event_type)s\" was triggered for %(target)s."
+msgstr "Served-Automatisierungsereignis „%(event_type)s“ für %(target)s wurde ausgelöst."
 
 msgid "%(minutes)dm %(seconds)ds"
 msgstr "%(minutes)dm %(seconds)ds"

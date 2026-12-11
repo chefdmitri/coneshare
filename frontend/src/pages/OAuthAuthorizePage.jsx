@@ -25,7 +25,7 @@ export function OAuthAuthorizePage({
   const [searchParams] = useSearchParams();
   const { t } = useTranslation();
   const branding = useBranding();
-  const brandName = branding?.brandName || 'Coneshare';
+  const brandName = branding?.brandName || 'Served';
   const brandLogoUrl = branding?.brandLogoUrl;
 
   const oauthParamsKey = searchParams.toString();

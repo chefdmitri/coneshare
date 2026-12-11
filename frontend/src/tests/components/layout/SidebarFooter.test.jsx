@@ -83,7 +83,7 @@ describe('SidebarFooter', () => {
     await i18n.changeLanguage('zh-hans');
     const { unmount } = renderSidebarFooter();
 
-    const zhLink = screen.getByRole('link', { name: /Coneshare 2\.0 更新亮点/ });
+    const zhLink = screen.getByRole('link', { name: /Served 2\.0 更新亮点/ });
     expect(zhLink).toHaveAttribute('href', WHATS_NEW.urls.zh);
     expect(screen.getByText('查看本次版本更新内容')).toBeInTheDocument();
     unmount();

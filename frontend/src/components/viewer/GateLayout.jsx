@@ -15,7 +15,7 @@ export function GateLayout({
   const { t } = useTranslation();
   const { brandName, brandLogoUrl, brandWebsiteUrl, termsUrl, privacyPolicyUrl } = useBranding();
 
-  const displayBrandName = brandName || 'Coneshare';
+  const displayBrandName = brandName || 'Served';
   const rawLogoUrl = publicMeta?.resolved_brand_logo_url || brandLogoUrl;
   const resolvedLogoUrl = rawLogoUrl && isSafeUrl(rawLogoUrl) ? rawLogoUrl : null;
 
@@ -112,7 +112,7 @@ export function GateLayout({
           <div className="mt-6 text-center space-y-3">
             <div className="flex items-center justify-center gap-2 text-xs text-gray-500 dark:text-zinc-400 font-medium">
               <a
-                href={brandWebsiteUrl || 'https://www.coneshare.com/about'}
+                href={brandWebsiteUrl || 'https://joinserved.com'}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-gray-900 dark:hover:text-white transition-colors"
@@ -137,19 +137,6 @@ export function GateLayout({
               >
                 {t('auth.privacy')}
               </a>
-            </div>
-            <div className="flex items-center justify-center gap-1.5 text-[11px] text-gray-400 dark:text-zinc-500">
-              <span>
-                {t('viewer.poweredBy')}{' '}
-                <a
-                  href="https://www.coneshare.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-semibold text-gray-700 dark:text-zinc-300 hover:underline"
-                >
-                  Coneshare
-                </a>
-              </span>
             </div>
           </div>
         </div>

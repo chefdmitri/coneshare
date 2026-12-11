@@ -128,12 +128,12 @@ class TestUserLanguagePreference:
         assert resp.data['old_password'] == ['Onjuist wachtwoord.']
 
     @pytest.mark.parametrize("lang, expected_subject, expected_snippet", [
-        ("en", "Verify your Coneshare account", "Welcome to Coneshare."),
-        ("zh-hans", "验证您的 Coneshare 账号", "欢迎使用 Coneshare。"),
-        ("ru", "Подтвердите ваш аккаунт Coneshare", "Добро пожаловать в Coneshare."),
-        ("de", "Bestätigen Sie Ihr Coneshare-Konto", "Willkommen bei Coneshare."),
-        ("fr", "Vérifiez votre compte Coneshare", "Bienvenue sur Coneshare."),
-        ("nl", "Verifieer uw Coneshare-account", "Welkom bij Coneshare."),
+        ("en", "Verify your Served account", "Welcome to Served."),
+        ("zh-hans", "验证您的 Served 账号", "欢迎使用 Served。"),
+        ("ru", "Подтвердите ваш аккаунт Served", "Добро пожаловать в Served."),
+        ("de", "Bestätigen Sie Ihr Served-Konto", "Willkommen bei Served."),
+        ("fr", "Vérifiez votre compte Served", "Bienvenue sur Served."),
+        ("nl", "Verifieer uw Served-account", "Welkom bij Served."),
     ])
     def test_signup_verification_email_task_language_override(self, mailoutbox, lang, expected_subject, expected_snippet):
         """Verify Celery signup verification email task respects language override for subject and body."""

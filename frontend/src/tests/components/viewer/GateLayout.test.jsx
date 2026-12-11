@@ -18,15 +18,14 @@ describe('GateLayout', () => {
       </GateLayout>
     );
 
-    expect(screen.getAllByText('Coneshare')[0]).toBeInTheDocument();
+    expect(screen.getAllByText('Served')[0]).toBeInTheDocument();
     expect(screen.queryByText('Vault')).not.toBeInTheDocument();
     expect(screen.getByText('Secure File Share')).toBeInTheDocument();
     expect(screen.queryByText('SECURE PORTAL ACCESS')).not.toBeInTheDocument();
     expect(screen.getByTestId('child-content')).toBeInTheDocument();
     expect(screen.getByText('Bob Manager')).toBeInTheDocument();
-    expect(screen.getByText('About Coneshare')).toBeInTheDocument();
-    const poweredByLink = screen.getByRole('link', { name: 'Coneshare' });
-    expect(poweredByLink).toHaveAttribute('href', 'https://www.coneshare.com/');
+    expect(screen.getByText('About Served')).toHaveAttribute('href', 'https://joinserved.com');
+    expect(screen.queryByText(/Powered by/i)).not.toBeInTheDocument();
   });
 
   it('renders custom badgeText when explicitly provided', () => {

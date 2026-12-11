@@ -6354,14 +6354,14 @@ class TestDataroomDownloadAllView:
             assert error_entry is not None, f"Expected Doc A_error.txt in {names}"
 
             error_text = zf.read(error_entry).decode('utf-8')
-            assert "[Coneshare Archive Note]" in error_text
+            assert "[Served Archive Note]" in error_text
             assert "Reason: HTTPError" in error_text
 
             # The original target file must NOT contain plaintext archive note
             pdf_entry = next((n for n in names if n.endswith('Doc A.pdf')), None)
             assert pdf_entry is not None
             pdf_bytes = zf.read(pdf_entry)
-            assert b"[Coneshare Archive Note]" not in pdf_bytes
+            assert b"[Served Archive Note]" not in pdf_bytes
 
     @patch('sharelinks.views._generate_watermarked_pdf')
     def test_download_dataroom_watermark_failure_writes_error_file(
@@ -6394,14 +6394,14 @@ class TestDataroomDownloadAllView:
             assert error_entry is not None, f"Expected Doc A_error.txt in {names}"
 
             error_text = zf.read(error_entry).decode('utf-8')
-            assert "[Coneshare Archive Note]" in error_text
+            assert "[Served Archive Note]" in error_text
             assert "Reason: RuntimeError" in error_text
 
             # The original target file must NOT contain plaintext archive note
             pdf_entry = next((n for n in names if n.endswith('Doc A.pdf')), None)
             assert pdf_entry is not None
             pdf_bytes = zf.read(pdf_entry)
-            assert b"[Coneshare Archive Note]" not in pdf_bytes
+            assert b"[Served Archive Note]" not in pdf_bytes
 
     @patch('sharelinks.views.requests.get')
     @patch('sharelinks.views.fileserver_client.generate_download_url')
@@ -6438,7 +6438,7 @@ class TestDataroomDownloadAllView:
             assert error_entry is not None, f"Expected Doc A_error.txt in {names}"
 
             error_text = zf.read(error_entry).decode('utf-8')
-            assert "[Coneshare Archive Note]" in error_text
+            assert "[Served Archive Note]" in error_text
             assert "Reason: ChunkedEncodingError" in error_text
             assert "Transfer was interrupted mid-stream after 23 bytes" in error_text
 
@@ -6448,7 +6448,7 @@ class TestDataroomDownloadAllView:
             assert pdf_entry is not None
             pdf_bytes = zf.read(pdf_entry)
             assert pdf_bytes == b"PARTIAL_CONTENT_CHUNK_1"
-            assert b"[Coneshare Archive Note]" not in pdf_bytes
+            assert b"[Served Archive Note]" not in pdf_bytes
 
     @patch('sharelinks.views.requests.get')
     @patch('sharelinks.views.fileserver_client.generate_download_url')

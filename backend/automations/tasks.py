@@ -285,7 +285,7 @@ def _build_event_sentence(event_type: str, payload: dict) -> str:
             }
         return _('Malware scanning failed for uploaded file from %(uploader)s.') % {'uploader': uploader}
 
-    return _('Coneshare automation event "%(event_type)s" was triggered for %(target)s.') % {
+    return _('Served automation event "%(event_type)s" was triggered for %(target)s.') % {
         'event_type': event_type,
         'target': target,
     }

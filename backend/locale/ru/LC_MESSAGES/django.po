@@ -38,11 +38,11 @@ msgstr "Учетная запись уже подтверждена."
 msgid "Wrong password."
 msgstr "Неверный пароль."
 
-msgid "Verify your Coneshare account"
-msgstr "Подтвердите ваш аккаунт Coneshare"
+msgid "Verify your Served account"
+msgstr "Подтвердите ваш аккаунт Served"
 
-msgid "Welcome to Coneshare."
-msgstr "Добро пожаловать в Coneshare."
+msgid "Welcome to Served."
+msgstr "Добро пожаловать в Served."
 
 msgid "Please verify your email to activate your account:"
 msgstr "Пожалуйста, подтвердите ваш email для активации аккаунта:"
@@ -80,11 +80,11 @@ msgstr "Подтвердить и просмотреть"
 msgid "If the button does not work, you can copy and paste this link into your browser:"
 msgstr "Если кнопка не работает, скопируйте и вставьте эту ссылку в браузер:"
 
-msgid "Coneshare Activity Notification"
-msgstr "Уведомление об активности Coneshare"
+msgid "Served Activity Notification"
+msgstr "Уведомление об активности Served"
 
-msgid "Coneshare Alert"
-msgstr "Оповещение Coneshare"
+msgid "Served Alert"
+msgstr "Оповещение Served"
 
 msgid "Hi %(owner_name)s,"
 msgstr "Здравствуйте, %(owner_name)s,"
@@ -137,8 +137,8 @@ msgstr "Детали сеанса просмотра:"
 msgid "Show Details"
 msgstr "Показать детали"
 
-msgid "Sent by Coneshare Automations."
-msgstr "Отправлено автоматизацией Coneshare."
+msgid "Sent by Served Automations."
+msgstr "Отправлено автоматизацией Served."
 
 msgid "All rights reserved."
 msgstr "Все права защищены."
@@ -146,8 +146,8 @@ msgstr "Все права защищены."
 msgid "Thank you,"
 msgstr "С уважением,"
 
-msgid "The Coneshare Team"
-msgstr "Команда Coneshare"
+msgid "The Served Team"
+msgstr "Команда Served"
 
 msgid "Anonymous"
 msgstr "Анонимный пользователь"
@@ -305,8 +305,8 @@ msgstr "Сбой сканирования на вредоносное ПО дл�
 msgid "Malware scanning failed for uploaded file from %(uploader)s."
 msgstr "Сбой сканирования на вредоносное ПО для файла, загруженного %(uploader)s."
 
-msgid "Coneshare automation event \"%(event_type)s\" was triggered for %(target)s."
-msgstr "Для %(target)s сработало событие автоматизации Coneshare «%(event_type)s»."
+msgid "Served automation event \"%(event_type)s\" was triggered for %(target)s."
+msgstr "Для %(target)s сработало событие автоматизации Served «%(event_type)s»."
 
 msgid "%(minutes)dm %(seconds)ds"
 msgstr "%(minutes)d мин %(seconds)d с"

@@ -20,5 +20,5 @@
 {% endif %}
 
 {% trans "Thank you," %}
-{% trans "The Coneshare Team" %}
+{% trans "The Served Team" %}
 
